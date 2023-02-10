@@ -30,6 +30,9 @@ Algunas de las razones por las que es importante:
 
 * Teclado y Mouse: Son los dispositivos de entrada principales para interactuar con la computadora.
 
+![maxresdefault](https://user-images.githubusercontent.com/111895431/217985931-7f987764-5857-4345-9711-68bc89b54995.jpg)
+
+
 ### Historia de los procesadores ###
 
 * Década de 1950 y 1960: Surgen los primeros y eran enormes , tenían pocas capacidades y velocidades limitadas, estos se usaron en computadoras mainframe y eran usados por personal especializado
@@ -95,3 +98,18 @@ RAM (memoria de acceso aleatorio), también conocida como memoria de acceso alea
 
 # 1.4 El Concepto de Interrupciones # 
 
+Una interrupción es una señal recibida por la CPU para detener temporalmente la ejecución de una tarea para procesar otra tarea más urgente. Estas interrupciones pueden ser causadas por varias razones y fuentes, como el teclado o el mouse. Cuando se recibe una interrupción, la CPU mantiene su estado actual y comienza a ejecutar un programa llamado "manejador de interrupciones", que determina la fuente de la interrupción y selecciona el software apropiado para manejarla. Cuando se atiende la interrupción, la CPU vuelve a su estado anterior y continúa ejecutando la tarea interrumpida. Este proceso se realiza muy rápidamente, lo que le permite realizar varias tareas al mismo tiempo.
+
+### Tipos de Interrupciones ### 
+
+* Interrupciones de hardware: son asincrónicas a la ejecución del procesador, es decir, pueden ocurrir en cualquier momento, independientemente de lo que esté haciendo la CPU en ese momento. Son generados por dispositivos externos a la CPU, como teclados, ratones, discos duros, etc.
+
+* Interrupción de software: una interrupción generada por un programa en ejecución, como una excepción, una llamada al sistema, una interrupción programada, etc. Para generarlos, el código máquina contiene varias instrucciones que permiten al programador generar interrupciones.
+
+* Interrupciones de alto nivel: Estas son interrupciones que tienen una prioridad alta y son manejadas inmediatamente por la CPU.
+ 
+* Interrupciones de bajo nivel: son interrupciones que tienen una prioridad baja y se procesan en el orden en que se reciben. Interrupciones de servicio: son interrupciones que brindan servicios específicos a la CPU, como la administración del reloj o la E/S de datos.
+ 
+* Interrupciones de tiempo: Estas son generadas por el reloj interno de la CPU para indicar que ha pasado una cierta cantidad de tiempo.
+
+# 1.5 Llamadas a Servicios del Sistema # 
