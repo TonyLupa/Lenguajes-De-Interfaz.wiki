@@ -113,3 +113,30 @@ Una interrupción es una señal recibida por la CPU para detener temporalmente l
 * Interrupciones de tiempo: Estas son generadas por el reloj interno de la CPU para indicar que ha pasado una cierta cantidad de tiempo.
 
 # 1.5 Llamadas a Servicios del Sistema # 
+
+Una llamada al sistema es un método o función que un proceso puede llamar un servicio del sistema operativo. Debido a que acceder a ciertos recursos del sistema requiere que el código se ejecute en modo privilegiado, el sistema operativo proporciona un conjunto de métodos o funciones que los programas pueden usar para acceder a esos recursos. En otras palabras, el sistema operativo actúa como intermediario, proporcionando interfaces de programación (API) que los programas pueden usar en cualquier momento para solicitar recursos administrados por el sistema operativo.
+ 
+Cuando se invoca una llamada al sistema, la ejecución del programa que la llamó se interrumpe y sus datos se guardan en la unidad de control de procesos, o PCB (process control unit), para que la ejecución pueda reanudarse más tarde.
+
+Algunos ejemplos de llamadas al sistema son las siguientes:
+
+* write: que se emplea para escribir un dato en un cierto dispositivo de Salida, tales como una pantalla 
+* read: que es usada para leer de un dispositivo de entrada, tales como un teclado un disco magnético.
+* open: que es usada para obtener un descriptor de un fichero del sistema, ese fichero suele pasarse a write.
+* close: que se emplea para cerrar un descriptor de fichero
+
+## Categorización de las llamadas al sistema. ## 
+
+Las llamadas al sistema se pueden agrupar en cinco categorías: 
+
+1.  Control de proceso.- Consta de crear, cargar, ejecutar, abortar y terminar un proceso,   así  como   obtener   y   establecer   atributos,   liberar   memoria  o esperar un suceso.
+
+1.  Manipulación de archivos.-  Esta categoría consiste de crear, abrir, leer, obtener atributos, establecer atributos, cerrar y eliminar archivos.
+
+1.  Manipulación de periféricos. -  Cualquier acción que requiera utilizar un periférico,   como   solicitar,   escribir,   leer,   obtener   y   establecer   atributos   y liberar periférico pertenece a esta categoría.
+
+1.  Manipulación de la información.-  Acciones que requieren obtener datos del sistema, como por ejemplo la fecha y hora pertenecen a esta categoría.
+
+1.  Comunicaciones.- Esta categoría consta de las acciones relacionadas con mensajes, como es crear la conexión, enviar y recibir mensajes, transferir información de estado y eliminar la conexión.
+
+
