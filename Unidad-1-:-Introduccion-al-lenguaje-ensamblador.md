@@ -164,13 +164,13 @@ Los modos de direccionamiento son formas diferentes de especificar operandos en 
 
 Si desea construir una aplicación, deberá seguir un proceso de ensamblaje donde necesitará usar varias herramientas que se utilizarán en el proceso de construcción de dicha aplicación. Se señalan tres puntos principales: la edición, la compilación y la enlazador. 
  
-Edicion. - Se requiere un editor para crear el código fuente del programa. Por ejemplo, puede usar el Bloc de notas 
- 
-Compilador. - Se necesita un compilador para convertir el código fuente en código objeto (lenguaje máquina). 
+* Edición. - Se requiere un editor para crear el código fuente del programa. Por ejemplo, puede usar el Bloc de notas 
+  
+* Compilación. - Se necesita un compilador para convertir el código fuente en código objeto (lenguaje máquina). 
 
-## Preparación de un programa para su ejecución. ## 
+* Enlazador. - Finalmente, se necesita un enlazador para leer el archivo de código objeto y comprobar que el programa no contiene llamadas a procedimientos en la biblioteca enlazada, lo que da como resultado un programa ejecutable. Preparar el programa para su ejecución.
 
-Enlazador. - Finalmente, se necesita un enlazador para leer el archivo de código objeto y comprobar que el programa no contiene llamadas a procedimientos en la biblioteca enlazada, lo que da como resultado un programa ejecutable. Preparar el programa para su ejecución. 
+## Preparación de un programa para su ejecución. ##  
  
 Primero, para preparar el programa para su ejecución, escriba el código fuente en un editor de texto. Podemos usar Notepad, NotePad++ o Sublime Text, generalmente usamos lenguaje ensamblador, en otros casos C, Python o incluso bash. Hay que tener en cuenta el dominio del idioma que utilizamos. Cuando genere un archivo, guárdelo con la extensión de archivo ".asm" para que el compilador lo reconozca como lenguaje ensamblador.
  
