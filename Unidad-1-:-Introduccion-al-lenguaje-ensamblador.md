@@ -1,5 +1,8 @@
 # 1.1 Importancia de la programación en lenguaje ensamblador # 
 
+![download (1)](https://user-images.githubusercontent.com/111895431/218004886-2f8e8f08-bbc5-4260-9daf-bb6b68781a4a.jpg)
+
+
 El lenguaje ensamblador es un tipo de lenguaje de bajo nivel utilizado para escribir programas informáticos, y constituye la representación más directa del código máquina específico para cada arquitectura de microprocesador.
 
 La importancia del lenguaje ensamblador es principalmente que se trabaja directamente con el microprocesador; por lo cual se debe de conocer el funcionamiento interno de este, tiene la ventaja de que en el se puede realizar cualquier tipo de programas que en los lenguajes de alto nivel nolo pueden realizar. Otro punto sería que los programas en ensamblador ocupan menos espacio en memoria.
@@ -98,6 +101,9 @@ RAM (memoria de acceso aleatorio), también conocida como memoria de acceso alea
 
 # 1.4 El Concepto de Interrupciones # 
 
+![download (2)](https://user-images.githubusercontent.com/111895431/218004996-f26bc26a-e594-4310-bcb4-9fab2337dbbd.jpg)
+
+
 Una interrupción es una señal recibida por la CPU para detener temporalmente la ejecución de una tarea para procesar otra tarea más urgente. Estas interrupciones pueden ser causadas por varias razones y fuentes, como el teclado o el mouse. Cuando se recibe una interrupción, la CPU mantiene su estado actual y comienza a ejecutar un programa llamado "manejador de interrupciones", que determina la fuente de la interrupción y selecciona el software apropiado para manejarla. Cuando se atiende la interrupción, la CPU vuelve a su estado anterior y continúa ejecutando la tarea interrumpida. Este proceso se realiza muy rápidamente, lo que le permite realizar varias tareas al mismo tiempo.
 
 ### Tipos de Interrupciones ### 
@@ -113,6 +119,9 @@ Una interrupción es una señal recibida por la CPU para detener temporalmente l
 * Interrupciones de tiempo: Estas son generadas por el reloj interno de la CPU para indicar que ha pasado una cierta cantidad de tiempo.
 
 # 1.5 Llamadas a Servicios del Sistema # 
+
+![download](https://user-images.githubusercontent.com/111895431/218005116-5605757b-9eda-4f0e-84a9-928e6b07b79a.png)
+
 
 Una llamada al sistema es un método o función que un proceso puede llamar un servicio del sistema operativo. Debido a que acceder a ciertos recursos del sistema requiere que el código se ejecute en modo privilegiado, el sistema operativo proporciona un conjunto de métodos o funciones que los programas pueden usar para acceder a esos recursos. En otras palabras, el sistema operativo actúa como intermediario, proporcionando interfaces de programación (API) que los programas pueden usar en cualquier momento para solicitar recursos administrados por el sistema operativo.
  
@@ -142,6 +151,9 @@ Cuando se invoca una llamada al sistema, la ejecución del programa que la llam�
 
 # 1.6 Modos de Direccionamiento # 
 
+![img5](https://user-images.githubusercontent.com/111895431/218005508-f0c537b2-ff95-4ccc-8330-a9ac637c2753.jpg)
+
+
 Los modos de direccionamiento son formas diferentes de especificar operandos en instrucciones en lenguaje ensamblador. Los modos de direccionamiento determinan el cálculo de la dirección de memoria real para los operandos usando información contenida en registros y/o constantes contenidas en instrucciones de máquina o en otros lugares.
 
 ### Tipos de Dirrecionamiento ### 
@@ -160,6 +172,10 @@ Los modos de direccionamiento son formas diferentes de especificar operandos en 
 
 * Direccionamiento de registro Indirecto: en este modo, el campo de dirección de la instrucción proporciona la dirección donde se almacena la dirección real en la memoria. El controlador encuentra la instrucción de la memoria y usa la parte de la dirección para acceder a la memoria nuevamente y lee la dirección real.
 
+![Direccionamiento](https://user-images.githubusercontent.com/111895431/218005527-971a72c2-7323-4148-8b12-3b7cd4bc863f.jpg)
+
+
+
 # 1.7 Proceso de ensamblado y ligado # 
 
 Si desea construir una aplicación, deberá seguir un proceso de ensamblaje donde necesitará usar varias herramientas que se utilizarán en el proceso de construcción de dicha aplicación. Se señalan tres puntos principales: la edición, la compilación y la enlazador. 
@@ -168,7 +184,9 @@ Si desea construir una aplicación, deberá seguir un proceso de ensamblaje dond
   
 * Compilación. - Se necesita un compilador para convertir el código fuente en código objeto (lenguaje máquina). 
 
-* Enlazador. - Finalmente, se necesita un enlazador para leer el archivo de código objeto y comprobar que el programa no contiene llamadas a procedimientos en la biblioteca enlazada, lo que da como resultado un programa ejecutable. Preparar el programa para su ejecución.
+* Enlazador. - Finalmente, se necesita un enlazador para leer el archivo de código objeto y comprobar que el programa no contiene llamadas a procedimientos en la biblioteca enlazada, lo que da como resultado un programa ejecutable. Preparar el programa para su ejecución. 
+
+![proceso-de-ensamblado-l](https://user-images.githubusercontent.com/111895431/218005831-3d2f099d-2917-44d3-b9f9-0539b8fe61db.jpg)
 
 ## Preparación de un programa para su ejecución. ##  
  
