@@ -199,17 +199,17 @@ Una vez que se compila el código objeto, los archivos .obj generados por el com
 Para poder desplegar los mensajes en lenguaje ensamblador es preciso conocer primero la estructura del lenguaje ensamblador, la cual es:
 
 * Palabras reservadas:
-* * PAGE: designa el número máximo de líneas para listar en una página y el número máximo de caracteres en una línea.
-* * TITLE: para hacer que un título en un programa se imprima en la línea 2 de cada página en el listado del programa.
-* * SEGMENTS Y ENDS
-* * ASSUME
+   * PAGE: designa el número máximo de líneas para listar en una página y el número máximo de caracteres en una línea.
+   * TITLE: para hacer que un título en un programa se imprima en la línea 2 de cada página en el listado del programa.
+   * SEGMENTS Y ENDS
+   * ASSUME
 * Identificadores: nombre que se le da a algunos elementos del programa.
 * Operación.
 * Operando.
 
-* Todos los gráficos y el texto que se muestran en el monitor se escriben en la RAM de visualización de video, para después enviarlos al monitor mediante el controlador de video. El controlador de video es en sí un microprocesador de propósito especial, que libera a la CPU principal del trabajo de controlar el hardware de video.
+ Todos los gráficos y el texto que se muestran en el monitor se escriben en la RAM de visualización de video, para después enviarlos al monitor mediante el controlador de video. El controlador de video es en sí un microprocesador de propósito especial, que libera a la CPU principal del trabajo de controlar el hardware de video.
 
-* Un monitor de pantalla de cristal líquido (LCD) digital directo recibe un flujo de bits digitales directamente desde el controlador de video, y no requiere del barrido de trama.
+ Un monitor de pantalla de cristal líquido (LCD) digital directo recibe un flujo de bits digitales directamente desde el controlador de video, y no requiere del barrido de trama.
 
 ![1 8li](https://user-images.githubusercontent.com/111895431/217998981-755f5392-dbc5-4a01-93b8-99cefd26bb0a.jpg)
 
