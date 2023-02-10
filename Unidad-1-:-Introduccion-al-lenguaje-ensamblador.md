@@ -66,10 +66,13 @@ Control Unit: La unidad de control es el componente principal del procesador res
 Caché: es un área pequeña en la memoria de la CPU que se utiliza para almacenar datos y programas de uso frecuente para mejorar la velocidad de ejecución de la CPU. 
 El caché es un tipo de RAM de alta velocidad que se utiliza para el almacenamiento temporal de datos. El caché está ubicado cerca del procesador y es mucho más rápido que la memoria principal (RAM) o los discos duros.
 
+![vonNeuman](https://user-images.githubusercontent.com/111895431/217985176-c84837f9-f1fa-4c69-8378-f07008f16d05.jpg)
+
 #  1.3 La Memoria Principal (RAM) # 
 
 RAM (memoria de acceso aleatorio), también conocida como memoria de acceso aleatorio, es una memoria de acceso aleatorio que se utiliza para almacenar datos y programas en las computadoras. El acceso aleatorio se refiere a formas de almacenamiento de datos, como discos, cintas, etc., que permiten el acceso a los datos almacenados en orden aleatorio en lugar de secuencial. Tiene memoria no volátil, lo que significa que cuando apagas la computadora, su contenido se borra. La memoria RAM se destaca de otros tipos de memoria por ser más rápida, lo que permite un acceso rápido a datos y programas.
 
+![download](https://user-images.githubusercontent.com/111895431/217985397-80875d88-4300-4a89-abd0-365c79cf0d62.jpg)
 
 
 ### Características ### 
@@ -87,3 +90,8 @@ RAM (memoria de acceso aleatorio), también conocida como memoria de acceso alea
 * DDR3 SDRAM.
 * DDR4 
 * DDR5 y LPDDR5 
+
+![memoria-ram](https://user-images.githubusercontent.com/111895431/217985672-9bed5f8e-c50f-4074-aaa1-f909493aa985.png)
+
+# 1.4 El Concepto de Interrupciones # 
+
