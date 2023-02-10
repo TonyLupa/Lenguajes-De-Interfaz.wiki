@@ -194,8 +194,6 @@ Una vez que se compila el código objeto, los archivos .obj generados por el com
 
 # 1.8 Desplegado de Mensajes en el monitor # 
 
-## MENSAJES EN EL MONITOR ## 
-
 Para poder desplegar los mensajes en lenguaje ensamblador es preciso conocer primero la estructura del lenguaje ensamblador, la cual es:
 
 * Palabras reservadas:
