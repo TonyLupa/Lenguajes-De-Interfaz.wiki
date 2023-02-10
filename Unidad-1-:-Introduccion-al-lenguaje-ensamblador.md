@@ -43,32 +43,47 @@ Algunas de las razones por las que es importante:
 * Década de 2000: Fue un período de gran evolución en la tecnología de los procesadores. También se desarrollaron procesadores multicore, un hito que permitió un mayor rendimiento y eficiencia energética.
 Ambas empresas ofrecen una amplia gama de procesadores para una amplia variedad de aplicaciones, incluyendo computadoras de escritorio, portátiles y servidores.
 
+
+
 ![evolucion intel](https://user-images.githubusercontent.com/111895431/217969760-54f48c5e-75cd-47af-88c0-19f7eccec3f9.jpg)
 
-### Evolucion del transistor ### 
 
-Estas compuertas lógicas se combinaron para crear circuitos más complejos, como los flip-flops, que son dispositivos de memoria digital básicos que pueden mantener un bit de información.
 
 Un microprocesador es un chip que contiene una CPU completa, incluida la arquitectura de la CPU, las unidades de ejecución, los registros y la unidad de control.
 
-Zoom al CPU Las partes principales de un CPU son: Arquitectura de la CPU: La arquitectura de la CPU define la forma en que funciona la CPU, incluyendo la cantidad de bits que se pueden procesar a la vez, el número de registros y la organización del pipeline.
+## Zoom al CPU ## 
 
-Arquitecturas más importantes en Orden cronológico: 
+Arquitectura de la CPU: la arquitectura de la CPU determina cómo funciona la CPU, incluida la cantidad de bits que se pueden procesar simultáneamente, la cantidad de registros y la organización de la canalización.
 
-* Arquitectura Von Neumann :
-Es una de las primeras arquitecturas de procesadores y se basa en la idea de que el procesador y la memoria son dos componentes distintos pero igualmente importantes de una computadora , esta arquitectura se caracteriza por tener una memoria central que almacena tanto los datos como las instrucciones para el procesador.
+Unidad de Ejecución: La Unidad de Ejecución es Un procesador encargado de realizar operaciones matemáticas y lógicas y tambien de tomar decisiones.
 
-* Arquitectura Harvard :
-Es una variante de la arquitectura Von Neumann y se caracteriza por tener dos bancos de memoria distintos, uno para los datos y otro para las instrucciones Arquitectura CISC La arquitectura CISC, o "Complex Instruction Set Computing", se caracteriza por tener un gran número de instrucciones complejas que pueden realizar múltiples tareas en una sola operación , esta arquitectura fue popular en la década de 1960 y 1970 y se utilizó en muchos de los primeros procesadores personales.
+Registros: Son pequeñas áreas de la memoria de la CPU que se utilizan para el almacenamiento temporal de información. Los registros son componentes de memoria rápidos en procesadores que almacenan y acceden a datos e instrucciones necesarios para ejecutar programas.
 
-* Arquitectura RISC :
-Se caracteriza por tener un número mucho más reducido de instrucciones simples. Esta arquitectura se diseñó para aumentar la eficiencia en la ejecución de instrucciones, ya que cada instrucción es más fácil de procesar que las instrucciones complejas de la arquitectura CISC, La arquitectura RISC fue popularizada en la década de 1980 y se utiliza en muchos de los procesadores modernos, Arquitectura VLIW La arquitectura VLIW, o "Very Long Instruction Word", se caracteriza por tener una instrucción muy larga que contiene información sobre múltiples operaciones.
+Buses: Son los canales de comunicación que permiten la transferencia de datos y comandos entre las diferentes partes de la CPU.
 
-* Arquitectura EPIC :
-Es una arquitectura de procesador que se enfoca en la paralelización explícita de instrucciones , permite una mayor escalabilidad y flexibilidad en la ejecución de tareas paralelas, lo que la hace adecuada para aplicaciones que requieren una gran cantidad de cálculos simultáneos.
+Control Unit: La unidad de control es el componente principal del procesador responsable de controlar y administrar el flujo de operaciones en el sistema.
 
-* Arquitectura x86 :
-Es una arquitectura de procesador de 32 bits que fue desarrollada por Intel en 1978.
-Esta arquitectura se ha convertido en un estándar de facto para los PC debido a su compatibilidad con una amplia variedad de sistemas operativos y aplicaciones.
-A pesar de que la arquitectura x86 ha sido ampliamente utilizada en la industria de la computación personal, también ha sido ampliamente criticada debido a su complejidad y dificultad para la optimización.
+Caché: es un área pequeña en la memoria de la CPU que se utiliza para almacenar datos y programas de uso frecuente para mejorar la velocidad de ejecución de la CPU. 
+El caché es un tipo de RAM de alta velocidad que se utiliza para el almacenamiento temporal de datos. El caché está ubicado cerca del procesador y es mucho más rápido que la memoria principal (RAM) o los discos duros.
 
+#  1.3 La Memoria Principal (RAM) # 
+
+RAM (memoria de acceso aleatorio), también conocida como memoria de acceso aleatorio, es una memoria de acceso aleatorio que se utiliza para almacenar datos y programas en las computadoras. El acceso aleatorio se refiere a formas de almacenamiento de datos, como discos, cintas, etc., que permiten el acceso a los datos almacenados en orden aleatorio en lugar de secuencial. Tiene memoria no volátil, lo que significa que cuando apagas la computadora, su contenido se borra. La memoria RAM se destaca de otros tipos de memoria por ser más rápida, lo que permite un acceso rápido a datos y programas.
+
+
+
+### Características ### 
+* Capacidad: La cual se mide en Gigabytes (GB).
+* Velocidad: Frecuencia con la que se pueden acceder a los datos que almacena, la cual se mide en MHz o GHz.
+* Latencia: Tiempo en el que tarda la memoria en responder a una solicitud de datos.
+* Configuración: Se puede configurar en módulos o barras individuales.
+
+### Tipos de memorias RAM ### 
+* SRAM.
+* DRAM.
+* SDRAM.
+* DDR.
+* DDR2 SDRAM.
+* DDR3 SDRAM.
+* DDR4 
+* DDR5 y LPDDR5 
