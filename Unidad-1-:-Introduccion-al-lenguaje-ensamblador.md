@@ -118,7 +118,7 @@ Una llamada al sistema es un método o función que un proceso puede llamar un s
  
 Cuando se invoca una llamada al sistema, la ejecución del programa que la llamó se interrumpe y sus datos se guardan en la unidad de control de procesos, o PCB (process control unit), para que la ejecución pueda reanudarse más tarde.
 
-Algunos ejemplos de llamadas al sistema son las siguientes:
+**Algunos ejemplos de llamadas al sistema son las siguientes:**
 
 * write: que se emplea para escribir un dato en un cierto dispositivo de Salida, tales como una pantalla 
 * read: que es usada para leer de un dispositivo de entrada, tales como un teclado un disco magnético.
@@ -127,7 +127,7 @@ Algunos ejemplos de llamadas al sistema son las siguientes:
 
 ## Categorización de las llamadas al sistema. ## 
 
-Las llamadas al sistema se pueden agrupar en cinco categorías: 
+**Las llamadas al sistema se pueden agrupar en cinco categorías:**
 
 1.  Control de proceso.- Consta de crear, cargar, ejecutar, abortar y terminar un proceso,   así  como   obtener   y   establecer   atributos,   liberar   memoria  o esperar un suceso.
 
@@ -140,3 +140,20 @@ Las llamadas al sistema se pueden agrupar en cinco categorías:
 1.  Comunicaciones.- Esta categoría consta de las acciones relacionadas con mensajes, como es crear la conexión, enviar y recibir mensajes, transferir información de estado y eliminar la conexión.
 
 
+# 1.6 Modos de Direccionamiento # 
+
+Los modos de direccionamiento son formas diferentes de especificar operandos en instrucciones en lenguaje ensamblador. Los modos de direccionamiento determinan el cálculo de la dirección de memoria real para los operandos usando información contenida en registros y/o constantes contenidas en instrucciones de máquina o en otros lugares.
+
+### Tipos de Dirrecionamiento ### 
+
+* Direccionamiento inmediato: las instrucciones de modo inmediato tienen un campo de operando en lugar de un campo de dirección. El campo de operando contiene el operando actual que se utilizará con la operación especificada en la instrucción. Las declaraciones de estado inmediato son útiles para inicializar registros a valores constantes.
+ 
+* Direccionamiento directo: Cuando la instrucción especifica la ubicación del operando. Según donde se encuentre el operando, puede ser: directamente en un registro o directamente en memoria.
+  
+* Direccionamiento relativo: esta instrucción especifica el desplazamiento del operando en relación con el puntero: el controlador calcula la dirección real sumando o restando el desplazamiento al puntero de referencia, que generalmente se encuentra en un registro. Hay diferentes estados dependiendo del marcador. 
+  
+* Direccionamiento indirecto: la ubicación especificada en la instrucción no es un operando, sino la dirección de memoria donde reside, y se requiere acceso a memoria adicional.
+  
+* Direccionamiento indirecto: en este modo de direccionamiento, no es necesario especificar ninguna dirección explícitamente porque la dirección del operando al que se accede o se utiliza se conoce en el propio código de operación. El que quieras operar. El programador necesita saber qué operando se está procesando.
+  
+* Direccionamiento de registro: se utiliza para especificar un operando en un registro. Registro de direccionamiento indirecto: en este modo, el campo de dirección de la instrucción proporciona la dirección donde se almacena la dirección real en la memoria. El controlador encuentra la instrucción de la memoria y usa la parte de la dirección para acceder a la memoria nuevamente y lee la dirección real.
