@@ -154,6 +154,30 @@ Los modos de direccionamiento son formas diferentes de especificar operandos en 
   
 * Direccionamiento indirecto: la ubicación especificada en la instrucción no es un operando, sino la dirección de memoria donde reside, y se requiere acceso a memoria adicional.
   
-* Direccionamiento indirecto: en este modo de direccionamiento, no es necesario especificar ninguna dirección explícitamente porque la dirección del operando al que se accede o se utiliza se conoce en el propio código de operación. El que quieras operar. El programador necesita saber qué operando se está procesando.
+* Direccionamiento implicito: en este modo de direccionamiento, no es necesario especificar ninguna dirección explícitamente porque la dirección del operando al que se accede o se utiliza se conoce en el propio código de operación. El que quieras operar. El programador necesita saber qué operando se está procesando.
   
-* Direccionamiento de registro: se utiliza para especificar un operando en un registro. Registro de direccionamiento indirecto: en este modo, el campo de dirección de la instrucción proporciona la dirección donde se almacena la dirección real en la memoria. El controlador encuentra la instrucción de la memoria y usa la parte de la dirección para acceder a la memoria nuevamente y lee la dirección real.
+* Direccionamiento de registro: se utiliza para especificar un operando en un registro. 
+
+* Direccionamiento de registro Indirecto: en este modo, el campo de dirección de la instrucción proporciona la dirección donde se almacena la dirección real en la memoria. El controlador encuentra la instrucción de la memoria y usa la parte de la dirección para acceder a la memoria nuevamente y lee la dirección real.
+
+# 1.7 Proceso de ensamblado y ligado # 
+
+Si desea construir una aplicación, deberá seguir un proceso de ensamblaje donde necesitará usar varias herramientas que se utilizarán en el proceso de construcción de dicha aplicación. Se señalan tres puntos principales: la edición, la compilación y la enlazador. 
+ 
+Edicion. - Se requiere un editor para crear el código fuente del programa. Por ejemplo, puede usar el Bloc de notas 
+ 
+Compilador. - Se necesita un compilador para convertir el código fuente en código objeto (lenguaje máquina). 
+
+## Preparación de un programa para su ejecución. ## 
+
+Enlazador. - Finalmente, se necesita un enlazador para leer el archivo de código objeto y comprobar que el programa no contiene llamadas a procedimientos en la biblioteca enlazada, lo que da como resultado un programa ejecutable. Preparar el programa para su ejecución. 
+ 
+Primero, para preparar el programa para su ejecución, escriba el código fuente en un editor de texto. Podemos usar Notepad, NotePad++ o Sublime Text, generalmente usamos lenguaje ensamblador, en otros casos C, Python o incluso bash. Hay que tener en cuenta el dominio del idioma que utilizamos. Cuando genere un archivo, guárdelo con la extensión de archivo ".asm" para que el compilador lo reconozca como lenguaje ensamblador.
+ 
+## Cómo compilar un programa fuente. ## 
+
+Cuando obtenemos el código fuente de una extensión que ya está construida con la extensión .asm, si estamos seguros de que está bien escrito y sin errores, procedemos a compilarlo en el ensamblador. El ensamblaje es el proceso de interpretar el código fuente en un código objeto que consiste en lenguaje de máquina. Podemos usar cualquier compilador, en este caso usaremos MASM (Microsoft Macro Assembler). MASM reconoce archivos de tipo .asm y a partir de esta fuente MASM genera un archivo con la extensión ".obj" 
+ 
+## Ejecución del programa. ## 
+
+Una vez que se compila el código objeto, los archivos .obj generados por el compilador deben vincularse y agregarse a las llamadas a procedimientos (si corresponde). Estos archivos .obj se generan como programas ejecutables con la extensión ".exe" o ".com" en otros casos 
