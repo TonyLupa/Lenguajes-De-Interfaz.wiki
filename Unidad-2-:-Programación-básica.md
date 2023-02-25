@@ -69,13 +69,13 @@ Esta función decrementa el valor del registro contador CX, si el valor contenid
 
 Dentro del lenguaje ensamblador no existe el tipo de dato cadena (string en otros lenguajes), por lo que para utilizarla es necesario tratar a las cadenas como un conjunto de caracteres reservados bajo el nombre de una sola variable.
 El lenguaje ensamblador cuenta con instrucciones que por su naturaleza sirven para el manejo de cadenas, estas son:
-**MOVSB:**
+* **MOVSB:**
 Mueve un byte desde una localidad de memoria hasta otra.
-**MOVSW:**
+* **MOVSW:**
 Mueve una palabra desde una localidad de memoria hasta otra.
-**LODSB:**
+* **LODSB:**
 Carga en la parte baja del registro acumulador (AL) el valor de la localidad de memoria determinada por DS:SI.
-**LODSW:**
+* **LODSW:**
 Carga en el registro acumulador (AX) el valor de la localidad de memoria determinada por DS:SI.
 
 ![image](https://user-images.githubusercontent.com/111895431/221326981-dc2577f6-ad20-4a3d-9445-ef99f22f0c23.png)
