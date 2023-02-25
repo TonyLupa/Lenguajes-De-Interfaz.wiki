@@ -1,0 +1,69 @@
+##  2.1 Ensamblador (y ligador) a utilizar ## 
+Aunque todos los ensambladores realizan básicamente las mismas tareas, podemos clasificarlos de acuerdo a características. Así podemos clasificarlos en: Ensambladores Cruzados (Cross-Assembler). Se denominan así los ensambladores que se utilizan en una computadora que posee un procesador diferente al que tendrán las computadoras donde va a ejecutarse el programa objeto producido. El empleo de este tipo de traductores permite aprovechar el soporte de medios físicos (discos, impresoras, pantallas, etc.), y de programación que ofrecen las máquinas potentes para desarrollar programas que luego los van a ejecutar sistemas muy especializados en determinados tipos de tareas. Ensambladores Residentes. Son aquellos que permanecen en la memoria principal de la computadora y cargan, para su ejecución, al programa objeto producido. Este tipo de ensamblador tiene la ventaja de que se puede comprobar inmediatamente el programa sin necesidad de transportarlo de un lugar a otro, como se hacía en cross-assembler, y sin necesidad de programas simuladores.+
+
+
+Sin embargo, puede presentar problemas de espacio de memoria, ya que el traductor ocupa espacio que no puede ser utilizado por el programador. Asimismo, también ocupará memoria el programa fuente y el programa objeto. Esto obliga a tener un espacio de memoria relativamente amplio. Es el indicado para desarrollos de pequeños sistemas de control y sencillos automatismo empleando microprocesadores. La ventaja de estos ensambladores es que permiten ejecutar inmediatamente el programa; la desventaja es que deben mantenerse en la memoria principal tanto el ensamblador como el programa fuente y el programa objeto.
+
+Macroensambladores. Son ensambladores que permiten el uso de macroinstrucciones (macros). Debido a su potencia, normalmente son programas robustos que no permanecen en memoria una vez generado el programa objeto. Puede variar la complejidad de los mismos, dependiendo de las posibilidades de definición y manipulación de las macroinstrucciones, pero normalmente son programas bastantes complejos, por lo que suelen ser ensambladores residentes.
+
+Microensambladores. Generalmente, los procesadores utilizados en las computadoras tienen un repertorio fijo de instrucciones, es decir, que el intérprete de las mismas interpretaba de igual forma un determinado código de operación. El programa que indica al intérprete de instrucciones de la UCP cómo debe actuar se denomina microprograma. El programa que ayuda a realizar esta microprograma se llama microensamblador. Existen procesadores que permiten la modificación de sus microprogramas, para lo cual se utilizan microensambladores. Ensambladores de una fase. Estos ensambladores leen una línea del programa fuente y la traducen directamente para producir una instrucción en lenguaje máquina o la ejecuta si se trata de una pseudoinstrucción. También va construyendo la tabla de símbolos a medida que van apareciendo las definiciones de variables, etiquetas, etc. Debido a su forma de traducción, estos ensambladores obligan a definir los símbolos antes de ser empleados para que, cuando aparezca una referencia a un determinado símbolo en una instrucción, se conozca la dirección de dicho símbolo y se pueda traducir de forma correcta. Estos ensambladores son sencillos, baratos y ocupan poco espacio, pero tiene el inconveniente indicado. Ensambladores de dos fases. Los ensambladores de dos fases se denominan así debido a que realizan la traducción en dos etapas. En la primera fase, leen el programa fuente y construyen una tabla de símbolos; de esta manera, en la segunda fase, vuelven a leer el programa fuente y pueden ir traduciendo totalmente, puesto que conocen la totalidad de los símbolos utilizados y las posiciones que se les ha asignado. Estos ensambladores son los más utilizados en la actualidad.
+![image](https://user-images.githubusercontent.com/111895431/221326449-fbfb5de0-eb0a-48ca-b786-bd4d2b9df168.png)
+
+## 2.2 Ciclos numéricos ## 
+
+La arquitectura de los procesadores x86 obliga al uso de segmentos de memoria
+para manejar la información, el tamaño de estos segmentos es de 64kb.
+
+La razón de ser de estos segmentos es que, considerando que el tamaño máximo
+de un número que puede manejar el procesador esta dado por una palabra de 16
+bits o registro, no sería posible accesar a más de 65536 localidades de memoria
+utilizando uno solo de estos registros, ahora, si se divide la memoria de la pc en
+grupos o segmentos, cada uno de 65536 localidades, y utilizamos una dirección
+en un registro exclusivo para localizar cada segmento, y entonces cada dirección
+de una casilla específica la formamos con dos registros, nos es posible accesar a
+una cantidad de 4294967296 bytes de memoria, lo cual es, en la actualidad, más
+memoria de la que veremos instalada en una PC.
+
+Para que el ensamblador pueda manejar los datos es necesario que cada dato o
+instrucción se encuentren localizados en el área que corresponde a sus
+respectivos segmentos. El ensamblador accesa a esta información tomando en
+cuenta la localización del segmento, dada por los registros DS, ES, SS y CS, y
+dentro de dicho registro la dirección del dato específico.
+
+Como en cualquier otro lenguaje de programación, hay ocasiones en las que es necesario hacer que el programa no siga una secuencia lineal, sino que repita varias veces una misma instrucción o bloque de instrucciones antes de continuar con el resto del programa, es para esto que se utilizan los ciclos.
+Existen 5 tipos de ciclos predefinidos en ensamblador, aunque también se pueden crear ciclos personalizados por medio de instrucciones de salto las cuales se verán en la sección 2.6 de este manual.
+Los ciclos predefinidos de ensamblador son los siguientes:
+
+* LOOP:
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
+Ejemplo:
+mov cx,25 :    Número de veces que se repetirá el ciclo, en este caso 25.
+ciclo:  Etiqueta que se utilizará como referencia para el ciclo loop.
+int 21h: Instrucción contenida dentro del ciclo (puede contener más de una instrucción).
+loop:  Ciclo loop que transferirá el control a la línea de la etiqueta ciclo en caso de que CX no sea cero.
+* LOOPE:
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de uno ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
+Ejemplo:
+ciclo: Etiqueta que se utilizará como referencia para el ciclo loope.
+int 21h: Instrucción contenida dentro del ciclo (puede contener más de una instrucción).
+loope: Ciclo loope que transferirá el control a la línea de la etiqueta ciclo en caso de que CX no sea cero y ZF sea igual a uno.
+
+
+* LOOPNE:
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo, esta es la operación contraria a loope.
+Ejemplo:
+ciclo: Etiqueta que se utilizará como referencia para el ciclo loopne.
+int 21h: Instrucción contenida dentro del ciclo (puede contener más de una instrucción).
+loopne: Ciclo loopne que transferirá el control a la línea de la etiqueta ciclo en caso de que CX no sea cero y ZF sea igual a cero.
+* LOOPZ:
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de uno ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo.
+Ejemplo:
+ciclo: Etiqueta que se utilizará como referencia para el ciclo loopz.
+int 21h: Instrucción contenida dentro del ciclo (puede contener más de una instrucción).
+loopz: Ciclo loopz que transferirá el control a la línea de la etiqueta ciclo en caso de que CX no sea cero y ZF sea igual a uno.
+* LOOPNZ:
+Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo, esta es la operación contraria a loopz.
+
+## 2.3 Captura básica de cadenas ## 
+## 2.4 Comparación y prueba ## 
+## 2.5 Salto ## 
