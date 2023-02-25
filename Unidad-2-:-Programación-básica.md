@@ -169,6 +169,6 @@ Salta cuando el valor es menor o igual, su condición es equivalente al salto JN
 
 **Ejemplo:**
 
-Salto:  Etiqueta a la que se hará referencia para el salto condicional.
-CMP al, bl: Comparación entre el valor almacenado en al y el almacenado en bl.
-JG Salto: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl
+* Salto:  Etiqueta a la que se hará referencia para el salto condicional.
+* CMP al, bl: Comparación entre el valor almacenado en al y el almacenado en bl.
+* JG Salto: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl
