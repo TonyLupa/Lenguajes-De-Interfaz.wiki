@@ -1,4 +1,4 @@
-##  2.1 Ensamblador (y ligador) a utilizar ## 
+#  2.1 Ensamblador (y ligador) a utilizar #
 Aunque todos los ensambladores realizan básicamente las mismas tareas, podemos clasificarlos de acuerdo a características. Así podemos clasificarlos en: Ensambladores Cruzados (Cross-Assembler). Se denominan así los ensambladores que se utilizan en una computadora que posee un procesador diferente al que tendrán las computadoras donde va a ejecutarse el programa objeto producido. El empleo de este tipo de traductores permite aprovechar el soporte de medios físicos (discos, impresoras, pantallas, etc.), y de programación que ofrecen las máquinas potentes para desarrollar programas que luego los van a ejecutar sistemas muy especializados en determinados tipos de tareas. Ensambladores Residentes. Son aquellos que permanecen en la memoria principal de la computadora y cargan, para su ejecución, al programa objeto producido. Este tipo de ensamblador tiene la ventaja de que se puede comprobar inmediatamente el programa sin necesidad de transportarlo de un lugar a otro, como se hacía en cross-assembler, y sin necesidad de programas simuladores.+
 
 
@@ -10,7 +10,7 @@ Microensambladores. Generalmente, los procesadores utilizados en las computadora
 
 ![image](https://user-images.githubusercontent.com/111895431/221326449-fbfb5de0-eb0a-48ca-b786-bd4d2b9df168.png)
 
-## 2.2 Ciclos numéricos ## 
+# 2.2 Ciclos numéricos # 
 
 La arquitectura de los procesadores x86 obliga al uso de segmentos de memoria
 para manejar la información, el tamaño de estos segmentos es de 64kb.
@@ -65,7 +65,7 @@ loopz: Ciclo loopz que transferirá el control a la línea de la etiqueta ciclo 
 * LOOPNZ:
 Esta función decrementa el valor del registro contador CX, si el valor contenido en CX es cero y ZF es diferente de cero ejecuta la siguiente instrucción, en caso contrario transfiere el control a la ubicación definida por la etiqueta utilizada al momento de declarar el ciclo, esta es la operación contraria a loopz.
 
-## 2.3 Captura básica de cadenas ## 
+# 2.3 Captura básica de cadenas # 
 
 Dentro del lenguaje ensamblador no existe el tipo de dato cadena (string en otros lenguajes), por lo que para utilizarla es necesario tratar a las cadenas como un conjunto de caracteres reservados bajo el nombre de una sola variable.
 El lenguaje ensamblador cuenta con instrucciones que por su naturaleza sirven para el manejo de cadenas, estas son:
@@ -81,7 +81,7 @@ Carga en el registro acumulador (AX) el valor de la localidad de memoria determi
 ![image](https://user-images.githubusercontent.com/111895431/221326981-dc2577f6-ad20-4a3d-9445-ef99f22f0c23.png)
 
 
-## 2.4 Comparación y prueba ## 
+# 2.4 Comparación y prueba # 
 
 La instrucción CMP pro lo común es utilizada para comparar dos campos de datos, uno de los cuales están contenidos en un registro. El formato general para CMP es:| [etiqueta:] | CMP | {registro/memoria}, {registro/memoria/inmediato}
 
@@ -100,4 +100,4 @@ Algunas derivaciones de CMPS son las siguientes:
 
 ![image](https://user-images.githubusercontent.com/111895431/221327490-a9927747-a0a8-46a8-bced-30380bedf7be.png)
 
-## 2.5 Salto ## 
+# 2.5 Salto # 
