@@ -15,7 +15,7 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 
 # Unidad 2 # 
 ## Practica 1 - Medio sumador ## 
-[Video Tutorial 100real no feik link directo jalando 2023 full mega sin biruz](https://youtu.be/85FxfViwzqA)
+[Video Tutorial 100%real no feik link directo jalando 2023 full mega sin biruz](https://youtu.be/85FxfViwzqA)
 ## Practica 2 - Hola Mundo mas detallado ## 
 [Hola Mundo](https://docs.google.com/document/d/19WxJgkBhYvXGT1_G4w1rcLkGFyWWce5Y/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
