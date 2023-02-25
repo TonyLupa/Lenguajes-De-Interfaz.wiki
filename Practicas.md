@@ -17,17 +17,17 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 ## Practica 1 - Medio sumador ## 
 
 ## Practica 2 - Hola Mundo mas detallado ## 
-https://docs.google.com/document/d/19WxJgkBhYvXGT1_G4w1rcLkGFyWWce5Y/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
+[Hola Mundo](https://docs.google.com/document/d/19WxJgkBhYvXGT1_G4w1rcLkGFyWWce5Y/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
 ## Practica 3 - Suma ##
-https://docs.google.com/document/d/1VlFm2VYL4sdVFn6sAtRrXotymjA-hK20/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
+[Suma](https://docs.google.com/document/d/1VlFm2VYL4sdVFn6sAtRrXotymjA-hK20/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
 ## Practica 4 - Resta ##
-https://docs.google.com/document/d/1YOpnvIv65XzObY9HSDoB9ULSjRi5DJ75/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
+[Resta](https://docs.google.com/document/d/1YOpnvIv65XzObY9HSDoB9ULSjRi5DJ75/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
 ## Practica 5 - Multiplicacion ##
-https://docs.google.com/document/d/18kG7VD9ar2bOvQR7urG-BANlk_mH_DB7/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
+[Multiplicacion](https://docs.google.com/document/d/18kG7VD9ar2bOvQR7urG-BANlk_mH_DB7/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
 ## Practica 6 - Division ## 
-
+[Division ](https://docs.google.com/document/d/1insieiDFxaPeFmQKOQLEHNKmnVKZoXmt/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
    
