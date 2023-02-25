@@ -14,7 +14,11 @@ https://docs.google.com/document/d/19WxJgkBhYvXGT1_G4w1rcLkGFyWWce5Y/edit?usp=sh
 https://docs.google.com/document/d/1VlFm2VYL4sdVFn6sAtRrXotymjA-hK20/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
 
 ## Practica 4 ##
+https://docs.google.com/document/d/1YOpnvIv65XzObY9HSDoB9ULSjRi5DJ75/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
 
 ## Practica 5 ##
+https://docs.google.com/document/d/18kG7VD9ar2bOvQR7urG-BANlk_mH_DB7/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true
 
-## Practica 6 ##    
+## Practica 6 ## 
+
+   
