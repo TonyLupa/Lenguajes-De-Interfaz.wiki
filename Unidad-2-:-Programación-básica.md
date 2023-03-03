@@ -345,6 +345,9 @@ Esta instrucción toma el último dato almacenado en la pila y lo carga al opera
 
 El valor contenido en el último espacio de la pila se almacena en el registro
 
+![image](https://user-images.githubusercontent.com/111895431/222814457-05738a74-ce27-4465-a38b-54a373a4c115.png)
+
+
 # 2.11 Obtención de cadena con representación decimal # 
 # 2.12 Instrucciones lógicas # 
 # 2.13 Desplazamiento y rotación # 
