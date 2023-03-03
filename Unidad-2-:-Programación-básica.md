@@ -218,24 +218,43 @@ Reduce en 1 el valor del registro al.
 El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones son las siguientes:
 
 **MOVC:**
+
 Esta instrucción permite transferir un carácter de una cadena.
+
 **MOVW:**
+
 Esta instrucción permite transferir una palabra de una cadena.
+
 **CMPC:**
+
 Este comando es utilizado para comparar un carácter de una cadena.
+
 **CMPW:**
+
 Esta instrucción es utilizada para comparar una palabra de una cadena.
+
 **SCAC:**
+
 Esta instrucción permite buscar un carácter de una cadena.
+
 **SCAW:**
+
 Esta instrucción se utiliza para buscar una palabra de una cadena.
+
 **LODC:**
+
 Esta instrucción permite cargar un carácter de una cadena.
+
 **LODW:**
+
 Esta instrucción es utilizada para cargar una palabra de una cadena.
+
 **STOC:**
+
 Esta instrucción permite guardar un carácter de una cadena.
+
 **STOW:**
+
 Esta instrucción es utilizada para guardar  una palabra de una cadena.
 
 ![image](https://user-images.githubusercontent.com/111895431/222812450-e02645f4-3f08-4f36-b64b-55ef5c8f9352.png)
