@@ -183,11 +183,11 @@ En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse
 
 La instrucción loop decrementa CX en 1, y transfiere el flujo del programa a la etiqueta dada como operando si CX es diferente a 1.
 
-* ** Instrucción LOOPE**
+* **Instrucción LOOPE**
 
 Propósito: Generar un ciclo en el programa considerando el estado de ZF
 
-* **LOOPE etiqueta **
+* **LOOPE etiqueta**
 
 Esta instrucción decrementa CX en 1. Si CX es diferente a cero y ZF es igual a 1, entonces el flujo del programa se transfiere a la etiqueta indicada como operando.
 
