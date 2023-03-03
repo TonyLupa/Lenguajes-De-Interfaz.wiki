@@ -16,6 +16,7 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 # Unidad 2 # 
 ## Practica 1 - Medio sumador ## 
 [Video Tutorial 100%real no feik link directo jalando 2023 full mega sin biruz](https://youtu.be/85FxfViwzqA)
+
 ## Practica 2 - Hola Mundo mas detallado ## 
 [Hola Mundo](https://docs.google.com/document/d/19WxJgkBhYvXGT1_G4w1rcLkGFyWWce5Y/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
@@ -29,5 +30,17 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 [Multiplicacion](https://docs.google.com/document/d/18kG7VD9ar2bOvQR7urG-BANlk_mH_DB7/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
 
 ## Practica 6 - Division ## 
-[Division ](https://docs.google.com/document/d/1insieiDFxaPeFmQKOQLEHNKmnVKZoXmt/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
-   
+[Division](https://docs.google.com/document/d/1insieiDFxaPeFmQKOQLEHNKmnVKZoXmt/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+## Practica 7 - Desplazamiento a la Izquierda ##
+[Desplazamiento Izquierda](https://docs.google.com/document/d/1C-zzznDF27eDstyuXkwL4ckFAnvbWfMn/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+## Practica 7 - Desplazamiento a la Derecha ##
+[Desplazamiento Derecha](https://docs.google.com/document/d/1L_jSw0mCqJ4buBzirK67STT9a_8OFUm-/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+## Practica 8 - Rotación a la Izquierda ##
+[Rotación Izquierda](https://docs.google.com/document/d/1iPepJjQ-UvCoujh1N1BPTfelmSKZtuJ0/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+
+## Practica 9 - Rotación a la Derecha ##
+[Rotación Derecha](https://docs.google.com/document/d/1-rcuDsxIGY_88ipHJc9zQ-v57-q_W7t_/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true) 
