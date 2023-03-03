@@ -200,6 +200,19 @@ Propósito: Generar un ciclo en el programa, considerando el estado de ZF
 Esta instrucción decrementa en uno a CX y transfiere el flujo del programa solo si ZF es diferente a 0.
 
 # 2.7 Incremento y decremento # 
+En ensamblador existen dos instrucciones que cumplen con el propósito de aumentar o reducir el valor contenido dentro de un registro.
+
+* INC:
+Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.
+* INC al: 
+Aumenta en 1 el valor del registro al.
+* DEC:
+Reduce en uno el valor contenido dentro del registro que se le dé como parámetro.
+* DEC al: 
+Reduce en 1 el valor del registro al.
+
+![image](https://user-images.githubusercontent.com/111895431/222640518-1c02cea7-d8fe-44a9-aaa3-d71f9d63671c.png)
+
 # 2.8 Captura de cadenas con formato # 
 # 2.9 Instrucciones aritméticas # 
 # 2.10 Manipulación de la pila # 
