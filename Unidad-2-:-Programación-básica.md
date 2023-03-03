@@ -326,6 +326,25 @@ Resta el operando fuente del destino.
 ![image](https://user-images.githubusercontent.com/111895431/222813257-39978a84-7ce5-4a72-b046-a49b865c47f1.png)
 
 # 2.10 Manipulación de la pila # 
+
+La pila es un grupo de localidades de memoria que se reservan para contar con un espacio de almacenamiento temporal cuando el programa se está ejecutando.
+
+La pila es una estructura de datos del tipo LIFO (Last In First Out), esto quiere decir que el último dato que es introducido en ella, es el primero que saldrá al sacar datos de la pila.
+
+Para la manipulación de la pila ensamblador cuenta con dos instrucciones especificas, las cuales son las siguientes:
+
+**Push:**
+
+Esta instrucción permite almacenar el contenido del operando dentro de la última posición de la pila.
+
+**Pop:**
+
+Esta instrucción toma el último dato almacenado en la pila y lo carga al operando.
+
+**Pop bx:**
+
+El valor contenido en el último espacio de la pila se almacena en el registro
+
 # 2.11 Obtención de cadena con representación decimal # 
 # 2.12 Instrucciones lógicas # 
 # 2.13 Desplazamiento y rotación # 
