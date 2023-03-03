@@ -319,6 +319,7 @@ operando fuente siempre se resta del destino.  Este tipo de substracción se uti
 *  **SUB**
 
 Substracción 
+
 Sintaxis: SUB destino, fuente 
 Resta el operando fuente del destino.
 
