@@ -175,7 +175,25 @@ Salta cuando el valor es menor o igual, su condición es equivalente al salto JN
 
 ![image](https://user-images.githubusercontent.com/111895431/221327889-6af38a5b-551c-4aa7-82ae-94557815c97f.png)
 
-# 2.6 Ciclos condicionales # 
+# 2.6 Ciclos condicionales #  
+Dentro de la programación existen ocasiones en la que es necesario ejecutar una misma instrucción un cierto número de veces, el cual no siempre es conocido por el programador o puede cambiar durante la ejecución del programa, para lo que existen los ciclos condicionales, los cuales una vez se cumpla la condición que tienen establecida, dejaran de ejecutarse como ciclo y permitirán que el programa continúe con su flujo normal.
+En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador.
+
+* **LOOP etiqueta**
+La instrucción loop decrementa CX en 1, y transfiere el flujo del programa a la etiqueta dada como operando si CX es diferente a 1.
+
+* ** Instrucción LOOPE**
+Propósito: Generar un ciclo en el programa considerando el estado de ZF
+
+* **LOOPE etiqueta **
+Esta instrucción decrementa CX en 1. Si CX es diferente a cero y ZF es igual a 1, entonces el flujo del programa se transfiere a la etiqueta indicada como operando.
+
+* **Instrucción LOOPNE**
+Propósito: Generar un ciclo en el programa, considerando el estado de ZF
+
+* **LOOPNE etiqueta **
+Esta instrucción decrementa en uno a CX y transfiere el flujo del programa solo si ZF es diferente a 0.
+
 # 2.7 Incremento y decremento # 
 # 2.8 Captura de cadenas con formato # 
 # 2.9 Instrucciones aritméticas # 
