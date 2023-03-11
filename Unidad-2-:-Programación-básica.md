@@ -446,6 +446,7 @@ división. Al terminar una operación de corrimiento, puede utilizar la instrucc
 (Salta si hay acarreo) para examinar el bit desplazado a la bandera de acarreo. 
 
 **DESPLAZAMIENTO O CORRIMIENTO DE BITS A LA IZQUIERDA.**
+
 Los corrimientos hacia la izquierda (SHL y SAL) mueven los bits a la izquierda, en
 el registro designado. SHL y SAL son idénticos en su operación. El bit desplazado
 fuera del registro ingresa a la bandera de acarreo. Las instrucciones de
