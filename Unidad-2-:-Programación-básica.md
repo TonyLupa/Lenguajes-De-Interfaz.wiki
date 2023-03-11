@@ -464,8 +464,7 @@ computadora, pueden realizar las siguientes acciones:
 
 * 1. Hacer referencia a un byte o a una palabra.
 * 2. Hacer referencia a un registro o a memoria.
-* 3. Realizar rotación a la derecha o a la izquierda. El bit que es desplazado fuera llena
-* el espacio vacante en la memoria o registro y también se copia en la bandera de acarreo.
+* 3. Realizar rotación a la derecha o a la izquierda. El bit que es desplazado fuera llena el espacio vacante en la memoria o registro y también se copia en la bandera de acarreo.
 * 4. Realizar rotación hasta 8 bits en un byte, 16 bits en una palabra y 32 bits en una palabra doble.
 * 5. Realizar rotación lógica (sin signo) o aritmética (con signo).
 
