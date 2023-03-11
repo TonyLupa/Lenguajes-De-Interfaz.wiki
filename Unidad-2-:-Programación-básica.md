@@ -416,7 +416,7 @@ El formato general para el corrimiento es:
 
 ![image](https://user-images.githubusercontent.com/111895431/224461111-b4389ef5-0c87-4a32-870b-4ab7a81cdf81.png)
 
-### DESPLAZAMIENTO O CORRIMIENTO DE BITS HACIA LA DERECHA.
+**DESPLAZAMIENTO O CORRIMIENTO DE BITS HACIA LA DERECHA.**
 
 Los corrimientos hacia la derecha (SHR y SAR) mueven los bits hacia la derecha
 en el registro designado. El bit recorrido fuera del registro mete la bandera de
@@ -445,7 +445,7 @@ mitades de valores y son mucho más rápidas que utilizar una operación de
 división. Al terminar una operación de corrimiento, puede utilizar la instrucción JC
 (Salta si hay acarreo) para examinar el bit desplazado a la bandera de acarreo. 
 
-DESPLAZAMIENTO O CORRIMIENTO DE BITS A LA IZQUIERDA.
+**DESPLAZAMIENTO O CORRIMIENTO DE BITS A LA IZQUIERDA.**
 Los corrimientos hacia la izquierda (SHL y SAL) mueven los bits a la izquierda, en
 el registro designado. SHL y SAL son idénticos en su operación. El bit desplazado
 fuera del registro ingresa a la bandera de acarreo. Las instrucciones de
@@ -457,7 +457,7 @@ izquierda
 
 ![image](https://user-images.githubusercontent.com/111895431/224461245-b168eb90-f1e9-487d-b6bd-66699577ab55.png)
 
-### ROTACION DE BITS (DESPLAZAMIENTO CIRCULAR)
+**ROTACION DE BITS (DESPLAZAMIENTO CIRCULAR)**
 
 Las instrucciones de rotación, que son parte de la capacidad lógica de la
 computadora, pueden realizar las siguientes acciones:
@@ -474,7 +474,7 @@ la constante inmediata solo puede ser 1; un valor de rotación mayor que 1 debe
 estar contenido en el registro CL. Procesadores posteriores permiten constantes
 inmediatas hasta el 31. El formato general para la rotación es:
 
-### ROTACIÓN A LA IZQUIERDA DE BITS
+**ROTACIÓN A LA IZQUIERDA DE BITS**
 
 Las rotaciones a la izquierda (ROL y RCL) desplazan a la izquierda los bits del
 registro designado. Las instrucciones de rotación a la izquierda estipulan datos
