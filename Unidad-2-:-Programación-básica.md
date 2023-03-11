@@ -397,6 +397,93 @@ Ejemplo:
 XOR ax,bx  Se aplica la instrucción XOR a los valores de ax y bx.
 
 # 2.13 Desplazamiento y rotación # 
+
+Las instrucciones de corrimiento, que son parte de la capacidad lógica de la
+computadora, pueden realizar las siguientes acciones:
+
+* 1. Hacer referencia a un registro o dirección de memoria.
+* 2. Recorre bits a la izquierda o a la derecha.
+* 3. Recorre hasta 8 bits en un byte, 16 bits en una palabra y 32 bits en una palabra doble.
+* 4. Corrimiento lógico (sin signo) o aritmético (con signo).
+
+El segundo operando contiene el valor del corrimiento, que es una constante (un
+valor inmediato) o una referencia al registro CL. Para los procesadores 8088/8086,
+la constante inmediata solo puede ser 1; un valor de corrimiento mayor que 1 debe
+estar contenido en el registro CL. Procesadores posteriores permiten constantes
+de corrimiento inmediato hasta 31.
+
+El formato general para el corrimiento es:
+
+![image](https://user-images.githubusercontent.com/111895431/224461111-b4389ef5-0c87-4a32-870b-4ab7a81cdf81.png)
+
+### DESPLAZAMIENTO O CORRIMIENTO DE BITS HACIA LA DERECHA.
+
+Los corrimientos hacia la derecha (SHR y SAR) mueven los bits hacia la derecha
+en el registro designado. El bit recorrido fuera del registro mete la bandera de
+acarreo. Las instrucciones de corrimiento a la derecha estipulan datos lógicos (sin
+signo) o aritméticos (con signo):
+
+![image](https://user-images.githubusercontent.com/111895431/224461151-461f22f0-b996-4891-8295-0f3a8bd218e2.png)
+
+Las siguientes instrucciones relacionadas ilustran SHR y datos con signo:
+
+![image](https://user-images.githubusercontent.com/111895431/224461205-2aee1b26-8454-4f47-872f-e9572f525a27.png)
+
+El primer SHR desplaza el contenido de AL un bit hacia la derecha. El bit de mas a
+la derecha es enviado a la bandera de acarreo, y el bit de mas a la izquierda se
+llena con un cero. El segundo SHR desplaza tres bits más a AL. La bandera de
+acarreo contiene de manera sucesiva 1, 1 y 0; además, tres bits 0 son colocados a
+la izquierda del AL.
+
+**SAR** se difiere de **SHR** en un punto importante: SAR utiliza el bit de signo para
+llenar el bit vacante de más a la izquierda. De esta manera, los valores positivos y
+negativos retienen sus signos. Las siguientes instrucciones relacionadas ilustran
+SAR y datos con signo en los que el signo es un bit 1:
+
+En especial, los corrimientos a la derecha son útiles para (dividir entre 2) obtener
+mitades de valores y son mucho más rápidas que utilizar una operación de
+división. Al terminar una operación de corrimiento, puede utilizar la instrucción JC
+(Salta si hay acarreo) para examinar el bit desplazado a la bandera de acarreo. 
+
+DESPLAZAMIENTO O CORRIMIENTO DE BITS A LA IZQUIERDA.
+Los corrimientos hacia la izquierda (SHL y SAL) mueven los bits a la izquierda, en
+el registro designado. SHL y SAL son idénticos en su operación. El bit desplazado
+fuera del registro ingresa a la bandera de acarreo. Las instrucciones de
+corrimiento hacia la izquierda estipulan datos lógicos (sin signo) y aritméticos (con
+signo):
+
+SHL: Desplazamiento lógico a la izquierda SAL: Desplazamiento aritmético a la
+izquierda 
+
+![image](https://user-images.githubusercontent.com/111895431/224461245-b168eb90-f1e9-487d-b6bd-66699577ab55.png)
+
+### ROTACION DE BITS (DESPLAZAMIENTO CIRCULAR)
+
+Las instrucciones de rotación, que son parte de la capacidad lógica de la
+computadora, pueden realizar las siguientes acciones:
+
+* 1. Hacer referencia a un byte o a una palabra.
+* 2. Hacer referencia a un registro o a memoria.
+* 3. Realizar rotación a la derecha o a la izquierda. El bit que es desplazado fuera llena
+* el espacio vacante en la memoria o registro y también se copia en la bandera de acarreo.
+* 4. Realizar rotación hasta 8 bits en un byte, 16 bits en una palabra y 32 bits en una palabra doble.
+* 5. Realizar rotación lógica (sin signo) o aritmética (con signo).
+
+El segundo operando contiene un valor de rotación, el cual es una constante (un
+valor inmediato) o una referencia al registro CL. Para los procesadores 8088/8086,
+la constante inmediata solo puede ser 1; un valor de rotación mayor que 1 debe
+estar contenido en el registro CL. Procesadores posteriores permiten constantes
+inmediatas hasta el 31. El formato general para la rotación es:
+
+### ROTACIÓN A LA IZQUIERDA DE BITS
+
+Las rotaciones a la izquierda (ROL y RCL) desplazan a la izquierda los bits del
+registro designado. Las instrucciones de rotación a la izquierda estipulan datos
+lógicos (sin signo) y aritméticos (con signo): 
+
+![image](https://user-images.githubusercontent.com/111895431/224461364-7418b91e-2ead-4c4a-a655-ed8d0fc5cecc.png)
+
+
 # 2.14 Obtención de una cadena con la representación hexadecimal # 
 # 2.15 Captura y almacenamiento de datos numéricos # 
 # 2.16 Operaciones básicas sobre archivos de disco # 
