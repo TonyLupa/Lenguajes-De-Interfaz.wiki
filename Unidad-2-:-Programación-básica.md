@@ -372,7 +372,7 @@ Ejemplo:
 
 NOT ax  Se aplica la negación al valor del registro ax.
 
-** AND:**
+**AND:**
 
 Esta instrucción también conocida como producto lógico requiere de dos operandos y su valor será igual a uno cuando los bits que se comparen ambos sean uno.
 
