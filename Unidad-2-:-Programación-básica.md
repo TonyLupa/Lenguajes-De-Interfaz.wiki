@@ -484,7 +484,89 @@ lógicos (sin signo) y aritméticos (con signo):
 
 
 # 2.14 Obtención de una cadena con la representación hexadecimal # 
+
+La conversión entre numeración binaria y hexadecimal es sencilla. Lo primero que
+se hace para una conversión de un número binario a hexadecimal es dividirlo en
+grupos de 4 bits, empezando de derecha a izquierda. En caso de que el último
+grupo (el que quede más a la izquierda) sea menor de 4 bits se rellenan los
+faltantes con ceros.
+
+Tomando como ejemplo el número binario 101011 lo dividimos en grupos de 4 bits
+y nos queda:
+
+10; 1011
+
+Rellenando con ceros el último grupo (el de la izquierda):
+
+0010; 1011
+
+después tomamos cada grupo como un número independiente y consideramos su
+valor en decimal:
+
+0010 = 2; 1011 = 11
+
+Pero como no podemos representar este número hexadecimal como 211 porqué
+sería un error, tenemos que sustituir todos los valores mayores a 9 por su
+respectiva representación en hexadecimal, con lo que obtenemos:
+
+2BH (Donde la H representa la base hexadecimal)
+
+Para convertir un número de hexadecimal a binario solo es necesario invertir estos
+pasos: se toma el primer dígito hexadecimal y se convierte a binario, y luego el
+segundo, y así sucesivamente hasta completar el número. 
+
 # 2.15 Captura y almacenamiento de datos numéricos # 
+
+Esta representación esta basada en la notación científica, esto es, representar un
+número en dos partes: su mantisa y su exponente.
+Poniendo como ejemplo el número 1234000, podemos representarlo como
+1.123*10^6, en esta última notación el exponente nos indica el número de
+espacios que hay que mover el espacio hacia la derecha para obtener el resultado
+original.
+
+En caso de que el exponente fuera negativo nos estaría indicando el número de
+espacios que hay que recorrer el punto decimal hacia la izquierda para obtener el
+original.
+
+Proceso de creación de un programa
+Para la creación de un programa es necesario seguir cinco pasos: diseño del
+algoritmo, codificación del mismo, su traducción a lenguaje máquina, la prueba del
+programa y la depuración.
+
+En la etapa de diseño se plantea el problema a resolver y se propone la mejor
+solución, creando diagramas esquemáticos útilizados para el mejor planteamiento
+de la solución.
+
+La codificación del programa consiste en escribir el programa en algún lenguaje de
+programación; en este caso específico en ensamblador, tomando como base la
+solución propuesta en el paso anterior.
+
+La traducción al lenguaje máquina es la creación del programa objeto, esto es, el
+programa escrito como una secuencia de ceros y unos que pueda ser interpretado
+por el procesador.
+
+La prueba del programa consiste en verificar que el programa funcione sin errores,
+o sea, que haga lo que tiene que hacer. 
+
 # 2.16 Operaciones básicas sobre archivos de disco # 
 
+Servicios de la interrupción 16h para manejo del teclado.
 
+**Función 00h.** Lee un carácter. Esta función maneja las teclas del teclado de 83
+teclas, pero no acepta entrada de las teclas adicionales en el teclado ampliado de
+101 teclas. Retorna en al el carácter, ah el código de rastreo si al=0 es una tecla
+de función extendida.
+
+* **Función 01h.** Determina si un carácter esta presente.
+
+* **Función 02h.** Regresa el estado actual de las teclas shift.
+
+* **Función 10h.** Lectura de un carácter del teclado.
+
+* **Función 11h.** Determina si esta presente un carácter.
+
+* **MOVS.** Mueve un byte, palabra o palabra doble desde una localidad en memoria direccionada por SI a otra localidad direccionada por DI.
+* **LODS.** Carga desde una localidad de memoria direccionada por SI un byte en AL, una palabra en AX o una palabra doble en EAX.
+* **STOS.** Almacena el contenido de los registros AL, AX, o EAX en la memoria direccionada por SI.
+* **CMPS.** Compara localidades de memoria de un byte, palabra o palabra doble direccionadas por SI, DI.
+* **SCAS.** Compara el contenido de AL, AX o EAX con el contenido de una localidad de memoria direccionada por SI.
