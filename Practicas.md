@@ -44,3 +44,6 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 
 ## Practica 9 - Rotación a la Derecha ##
 [Rotación Derecha](https://docs.google.com/document/d/1-rcuDsxIGY_88ipHJc9zQ-v57-q_W7t_/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true) 
+
+
+## Practica 10 - Leer Terminal ##
