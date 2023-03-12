@@ -47,3 +47,4 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 
 
 ## Practica 10 - Leer Terminal ##
+[Leer Terminal](https://docs.google.com/document/d/1rCJ0b7xEPabGBjn78eLT-8G68a7AMW9G/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
