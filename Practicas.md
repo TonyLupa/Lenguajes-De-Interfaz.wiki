@@ -48,3 +48,16 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 
 ## Practica 10 - Leer Terminal ##
 [Leer Terminal](https://docs.google.com/document/d/1rCJ0b7xEPabGBjn78eLT-8G68a7AMW9G/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+
+# Unidad 3 # 
+
+## Practica 1 - AND ## 
+[AND](https://docs.google.com/document/d/1yt4IJG-Wqpxg4GBR_i32Nmd_Yl6NGuOX/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+## Practica 2 - If ## 
+[If](https://docs.google.com/document/d/18wO1fF8k2EWjWrvpu52OWugqz-L8YQj9/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
+## Practica 3 - FOR ##
+[FOR](https://docs.google.com/document/d/12fWyyEFIlfkKcWemA_6DSwK4okKV7nMO/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
+
