@@ -67,3 +67,6 @@ Contiene todas las instrucciones que ejecutara la macro cuando sea llamada dentr
 Toda macro debe terminar con la palabra reservada ENDM para indicar el fin de la misma.
 
 Al igual que con los procedimientos, existen dos tipos de macros que son externas e internas, pero son muy fáciles de utilizar de cualquiera de las dos formas, si se desea utilizar una macro externa se escribe la palabra Include seguida del nombre del archivo de texto donde están guardadas las macros antes del código del programa.
+
+![image](https://user-images.githubusercontent.com/111895431/233757208-f7df351b-e28d-4200-bca0-3790a1027e76.png)
+
