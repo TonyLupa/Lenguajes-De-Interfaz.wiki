@@ -45,6 +45,9 @@ _INCLUDE:_
 
 Enlaza el programa que llama el procedimiento con el que lo contiene, permitiendo utilizarlo como si fuera un procedimiento propio.
 
+![image](https://user-images.githubusercontent.com/111895431/233757462-9e968043-0dd5-46dc-8d87-864811a66263.png)
+
+
 
 # 3.2 Macros
 
