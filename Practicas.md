@@ -71,7 +71,4 @@ https://docs.google.com/document/d/17YMpj3XbX_fZaMbSn7flhb98ynOlzVnI/edit?usp=sh
 # Unidad 4 # 
 
 ## Practica 1 - Pantalla ## 
-[Pantalla](# Unidad 3 # 
-
-## Practica 1 - AND ## 
-[AND](https://docs.google.com/document/d/1yt4IJG-Wqpxg4GBR_i32Nmd_Yl6NGuOX/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true))
+[Pantalla](https://docs.google.com/document/d/1FvJNjsIkkr0v6DZ5LbpMizIqGk__8s8q/edit?usp=sharing&ouid=106290041245026114206&rtpof=true&sd=true)
